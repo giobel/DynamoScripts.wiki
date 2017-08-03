@@ -24,3 +24,5 @@ public static List<List<Revit.Elements.Element>> GetElementsOfFamilyType(List<Re
                 if (list.Count != 0)
                     output.Add(list);
             }
+            return output;
+        }
